@@ -1,0 +1,16 @@
+.integrantes{
+    padding: 10px;
+    display: flex;
+}
+
+.integrante{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.integranteImg{
+    width: 250px;
+    border-radius: 20px;
+    padding: 10px;
+}
